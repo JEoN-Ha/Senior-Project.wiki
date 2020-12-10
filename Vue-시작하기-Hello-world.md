@@ -44,12 +44,12 @@ vue-cli 설치에 관한 조사를 하다보면 명령어가 크게 2개로 갈�
 ## 프로젝트 생성
 - cmd 창에서 프로젝트를 만들 폴더로 이동한다.
 - `vue create vue_hello_world` 으로 프로젝트를 생성한다.
-![vue_please_pick_a_preset](fora22/_img/vue_please_pick_a_preset.PNG)
+![vue_please_pick_a_preset](https://user-images.githubusercontent.com/48875566/101752496-f1614300-3b14-11eb-91c6-cb79ea6244ea.PNG)
 - 생성하면 `vue please pick a preset`이란 말과 함께 `vue 2`와 `vue 3`, `select features` 중 선택하라고 창이 뜬다.
 - 원래 Reference에 따르면 Default를 누르라고 하지만, Default가 2개다.
 - **알아보니 vue 2에서 vue 3로 이사중이여서 버전이 다르다고 한다.**
 - 고민하다가 결국 `vue 3 Default`로 설치했다.
-
+![vue_pick_the_package_manager](https://user-images.githubusercontent.com/48875566/101752541-0047f580-3b15-11eb-8a18-5263579c8705.PNG)
 - 또 창이 뜨는데 `Lise Yarn`을 눌러준다.
 - 설치 완료 후, `vue_hello_world` 폴더로 이동한다(cd 명령어).
 - `yarn serve` 명령어를 치면 local 주소가 나오면서 vue의 기본 웹페이지가 생성된다.
