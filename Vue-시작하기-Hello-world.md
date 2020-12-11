@@ -59,7 +59,5 @@ vue-cli 설치에 관한 조사를 하다보면 명령어가 크게 2개로 갈�
 
 # Reference
 
-- [[React 따라하기 #1] React 개발에 필요한 도구 설치](https://hello-bryan.tistory.com/97?category=695724)
-- [윈도우10 에서 React js (create-react-app 도구) 설치하기](https://leeph.tistory.com/25?category=680041)
 - [Vue Cli 초기 세팅](https://velog.io/@recordboy/Vue-Cli-%EC%B4%88%EA%B8%B0-%EC%84%B8%ED%8C%85)
 - [Vue 3로 마이그레이션하기 위해 준비해야 할 것](https://ui.toast.com/weekly-pick/ko_20200804#vue-3%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-%EC%A4%80%EB%B9%84%ED%95%B4%EC%95%BC-%ED%95%A0-%EA%B2%83)
