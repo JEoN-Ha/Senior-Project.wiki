@@ -1,7 +1,3 @@
-- React에서 중요할 수도 있는 이모저모를 기록하는 문서
-- 지속적으로 Update할 예정
-- '추가하면 괜찮겠다' 싶은 것도 추가해주면 압도적 감사!!
-
 # 이벤트 bind 함수에 관하여
 ```JavaScript
 let obj = {name : 'egoing'};
@@ -25,4 +21,60 @@ bindTest2();
 
 즉, `bind()` 함수에 들어간 `obj` 객체가 `bindTest2`의 `this` 객체가 되는 것이다. 
 
-이때 `bindTest2`는 `bindTest` 함수와 내용은 같다.ㅁ
+이때 `bindTest2`는 `bindTest` 함수와 내용은 같다.
+
+**자세한 것은 [여기](https://ko.reactjs.org/docs/handling-events.html)에**
+
+# 이벤트 setState 함수에 관하여
+Component는 만들어질때 자동적으로(그리고 우선적으로) `constructor(props)` 함수를 실행하게 된다(이는 다른 언어들의 웬만한 class와 같다). **즉 객체가 만들어지면 constructor(생성자)가 호출된다.** 
+
+참고로 Component의 Instance가 생성되어 DOM에 삽입될 때 다음 순서로 호출된다.
+1. `constructor()`
+2. `static getDeriveStateFromProps()`
+3. `render()`
+4. `componentDidMount()`
+
+이때 보통 `state` 값을 정해주게 되는데 생성자 호출이후에 event로 인해 state 값을 바꾸려면 보통 이렇게 쓸 수 있다.
+```javascript
+class App extends Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      mode:'read',
+      subject:{title:'WEB', sub:'world wide web'},
+      welcome:{title:'welcome', desc:'hello react'}
+    }
+  }
+  render() {
+    <div className = "APP">
+      this.state.mode = 'welcome';
+    </div>
+  }
+}
+```
+
+이렇게 되면 `this.state.mode`값이 변하지 않는다.
+
+따라 다음과 같이 써야된다.
+```JavaScript
+class App extends Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      mode:'read',
+      subject:{title:'WEB', sub:'world wide web'},
+      welcome:{title:'welcome', desc:'hello react'}
+    }
+  }
+  render() {
+    <div className = "APP">
+      this.setState({
+        mode: 'welcome'
+      });
+    </div>
+  }
+}
+```
+`this.setState` 함수로 작성하면 안전하게 변경할 수 있다.
+## 주의사항
+[react 공식 홈페이지](https://ko.reactjs.org/docs/react-component.html)에 따르면 `constructor()` 내부에서 `setState()`를 호출하지 말라고 써져있다.주의하자.
