@@ -1,3 +1,7 @@
+- React에서 중요할 수도 있는 이모저모를 기록하는 문서
+- 지속적으로 Update할 예정
+- '추가하면 괜찮겠다' 싶은 것도 추가해주면 압도적 감사!!
+
 # 이벤트 bind 함수에 관하여
 ```JavaScript
 let obj = {name : 'egoing'};
