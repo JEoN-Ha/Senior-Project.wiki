@@ -93,7 +93,7 @@ class App extends Component {
 자식이 부모(상위 컴포넌트)의 state화 되어있는 값을 변경하고싶을땐 setState() 라는 함수를 사용(이벤트)
 
 # Reference
-[이벤트 처리하기](https://ko.reactjs.org/docs/handling-events.html)
-[React.Component](https://ko.reactjs.org/docs/react-component.html)
-[React Props, State 이해 및 사용법](https://studyingych.tistory.com/52)
-[React - 18. 베이스 캠프](https://youtu.be/b9IaQ3Dkucw)
+- [이벤트 처리하기](https://ko.reactjs.org/docs/handling-events.html)
+- [React.Component](https://ko.reactjs.org/docs/react-component.html)
+- [React Props, State 이해 및 사용법](https://studyingych.tistory.com/52)
+- [React - 18. 베이스 캠프](https://youtu.be/b9IaQ3Dkucw)
