@@ -1,3 +1,7 @@
+- **React에서 중요할 수도 있는 이모저모를 기록하는 문서**
+- 지속적으로 Update할 예정
+- '추가하면 괜찮겠다' 싶은 것도 추가해주면 압도적 감사!!
+
 # 이벤트 bind 함수에 관하여
 ```JavaScript
 let obj = {name : 'egoing'};
@@ -80,6 +84,16 @@ class App extends Component {
 [react 공식 홈페이지](https://ko.reactjs.org/docs/react-component.html)에 따르면 `constructor()` 내부에서 `setState()`를 호출하지 말라고 써져있다.주의하자.
 
 # Tree식 Component 구조에서
+![image](https://user-images.githubusercontent.com/48875566/102014725-d6a00000-3d9a-11eb-865a-8eea5edae643.png)
+1. props는 부모 컴포넌트가 자식 컴포넌트에게 주는 값.
+자식 입장에서는 props를 받기만하고 받아온것을 직접 수정은 불가하다. => read only
+
+2. state는 컴포넌트 내부에서 선언하고 내부에서 값을 변경할수있다.
+부모가 자식(하위 컴포넌트)의 state화 되어있는 값을 변경하고싶을땐 props로 변경한다.
+자식이 부모(상위 컴포넌트)의 state화 되어있는 값을 변경하고싶을땐 setState() 라는 함수를 사용(이벤트)
 
 # Reference
+[이벤트 처리하기](https://ko.reactjs.org/docs/handling-events.html)
+[React.Component](https://ko.reactjs.org/docs/react-component.html)
 [React Props, State 이해 및 사용법](https://studyingych.tistory.com/52)
+[React - 18. 베이스 캠프](https://youtu.be/b9IaQ3Dkucw)
