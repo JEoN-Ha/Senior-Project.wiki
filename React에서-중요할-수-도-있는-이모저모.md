@@ -78,3 +78,8 @@ class App extends Component {
 `this.setState` 함수로 작성하면 안전하게 변경할 수 있다.
 ## 주의사항
 [react 공식 홈페이지](https://ko.reactjs.org/docs/react-component.html)에 따르면 `constructor()` 내부에서 `setState()`를 호출하지 말라고 써져있다.주의하자.
+
+# Tree식 Component 구조에서
+
+# Reference
+[React Props, State 이해 및 사용법](https://studyingych.tistory.com/52)
