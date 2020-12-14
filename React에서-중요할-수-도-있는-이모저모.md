@@ -92,6 +92,27 @@ class App extends Component {
 부모가 자식(하위 컴포넌트)의 state화 되어있는 값을 변경하고싶을땐 props로 변경한다.
 자식이 부모(상위 컴포넌트)의 state화 되어있는 값을 변경하고싶을땐 setState() 라는 함수를 사용(이벤트)
 
+# shouldComponentUpdate
+```JavaScript
+class App extends Component {
+    shouldComponentUpdate(newProps, newState) {
+        console.log(newProps.data);
+        if(this.props.data === newProps.data) {
+            return false;
+        }
+        return true;
+    }
+    render() {
+
+    }
+}
+```
+위의 `shouldComponentUpdate`함수의 return값을 true로 쓰면 정상적으로 돌아간다. state 값이 변경 할 때마다 `render()` 함수를 계속 호출 하기 때문이다.
+
+그러나 `return false`를 하면 `render()` 함수가 호출되지 않는다. 따라서 보여지는 것이 변경되지 않는다.
+
+또한 `shouldComponentUpdate` 함수의 `newProps`와 `newState`를 통해 변경된 값에 접근할 수 있다. return 전에 `this.props.data`로 하면 변경되기 전의 `data` 값이 나온다.
+
 # Reference
 - [이벤트 처리하기](https://ko.reactjs.org/docs/handling-events.html)
 - [React.Component](https://ko.reactjs.org/docs/react-component.html)
