@@ -1,4 +1,3 @@
-# React Developer Tools
 [React 홈페이지](https://ko.reactjs.org/docs/optimizing-performance.html)에서 디버깅 툴 다운 가능
 **Chrome, Firefox 따로 링크 올라가 있으니까 그냥 [요기(크롬 확장 프로그램)](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) 들어가서 바로 다운 받으면 됨!**
 
