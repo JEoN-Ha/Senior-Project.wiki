@@ -113,6 +113,30 @@ class App extends Component {
 
 또한 `shouldComponentUpdate` 함수의 `newProps`와 `newState`를 통해 변경된 값에 접근할 수 있다. return 전에 `this.props.data`로 하면 변경되기 전의 `data` 값이 나온다.
 
+# return() 안에서 주석 처리 시 유의할 점
+```JavaScript
+class Subject extends Component {
+  render() {
+    return (
+      // 안녕
+    );
+  }
+}
+```
+보통 주석 처리할 때 사용하는 //을 사용하면 주석이 되지않고 에러가 날 것이다.
+그럴때는 !
+
+```JavaScript
+class Subject extends Component {
+  render() {
+    return (
+      {/* 안녕 */}
+    );
+  }
+}
+```
+**이렇게 원하는 주석을 /* */을 사용하여 쓰고, 이 주석 전체를 {}로 감싸야한다 !!**
+
 # Reference
 - [이벤트 처리하기](https://ko.reactjs.org/docs/handling-events.html)
 - [React.Component](https://ko.reactjs.org/docs/react-component.html)
