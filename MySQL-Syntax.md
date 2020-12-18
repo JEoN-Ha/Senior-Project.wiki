@@ -15,7 +15,7 @@
 
 노란색으로 칠해진 코드 입력해보기
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcYgGor%2FbtqQH90vetd%2FsAfbs4QHm8F8QlPKDETKQ0%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcYgGor%2FbtqQH90vetd%2FsAfbs4QHm8F8QlPKDETKQ0%2Fimg.png" width="80%">
 
 <br>
 <br>
@@ -173,7 +173,7 @@ USE [데이터베이스 이름];
 
 <br>
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FzszjG%2FbtqQzRfJDX6%2FXtE4eicPRckkIaS4h3CU50%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FzszjG%2FbtqQzRfJDX6%2FXtE4eicPRckkIaS4h3CU50%2Fimg.png" width="80%">
 
 <br>
 
@@ -181,7 +181,7 @@ USE [데이터베이스 이름];
 
 *여기서 `SELECT *FROM person;`하면 아무것도 안나옴*
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbLjEB9%2FbtqQJEeBY4J%2F4XchWulrbfSVfrbrmnBnKk%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbLjEB9%2FbtqQJEeBY4J%2F4XchWulrbfSVfrbrmnBnKk%2Fimg.png" width="40%">
 
 
 
@@ -196,20 +196,20 @@ USE [데이터베이스 이름];
 
 - 바로 위에서 `DESC person` 했을때와의 차이는 `phone_number`라는 Field가 새로 생김
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FroUwk%2FbtqQKvaFL0H%2FW8YM107WK4LL5ZKF793RL0%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FroUwk%2FbtqQKvaFL0H%2FW8YM107WK4LL5ZKF793RL0%2Fimg.png" width="40%">
 
 - 위에서 생성한 `phone_number` Field의 Type를 VARCHAR(20)으로 변경
 
 <br>
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FkCW0n%2FbtqQBGLPhy2%2FLTVQg9l8qv692IcckmxcOk%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FkCW0n%2FbtqQBGLPhy2%2FLTVQg9l8qv692IcckmxcOk%2Fimg.png" width="40%">
 
 - `phone_number` Field를 삭제!
 
 <br>
 
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbUTZyd%2FbtqQBGE3jTv%2FvdOCRQPndw1ktAaKgO19y0%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbUTZyd%2FbtqQBGE3jTv%2FvdOCRQPndw1ktAaKgO19y0%2Fimg.png" width="40%">
 
 <br>
 
@@ -220,7 +220,7 @@ USE [데이터베이스 이름];
 
 - rows입력하기
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F8GjLd%2FbtqQzQVt70L%2FIqByYvrF0EiGHHnlJ4BqfK%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F8GjLd%2FbtqQzQVt70L%2FIqByYvrF0EiGHHnlJ4BqfK%2Fimg.png" width="50%">
 
 <br>
 
@@ -234,12 +234,12 @@ USE [데이터베이스 이름];
 <br>
 
  - name이 `Peter`인 항목만 출력하기
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FXZr8x%2FbtqQBGyhC9C%2F9mIQQxqzV7XAKhyU8RTsOK%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FXZr8x%2FbtqQBGyhC9C%2F9mIQQxqzV7XAKhyU8RTsOK%2Fimg.png" width="40%">
 
 <br>
 
 - id 내림차순으로 정렬하기
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fts4Lx%2FbtqQCzsb1AT%2FWzCiMHrak0geTKVKA5iug0%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fts4Lx%2FbtqQCzsb1AT%2FWzCiMHrak0geTKVKA5iug0%2Fimg.png" width="40%">
 
 
 <br>
@@ -252,7 +252,7 @@ USE [데이터베이스 이름];
 
 <br>
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FYbV2q%2FbtqQE9T06E5%2FdkjMeYP09kp8OZ57ApYk4K%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FYbV2q%2FbtqQE9T06E5%2FdkjMeYP09kp8OZ57ApYk4K%2Fimg.png" width="40%">
 
 <br>
 <br>
@@ -262,7 +262,7 @@ USE [데이터베이스 이름];
 <br>
 <br>
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcaLD0E%2FbtqQKt4ZVrS%2FsnXVd58ZKgz5UFFBaPqQGk%2Fimg.png" width="60%">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcaLD0E%2FbtqQKt4ZVrS%2FsnXVd58ZKgz5UFFBaPqQGk%2Fimg.png" width="40%">
 
 
 ***
