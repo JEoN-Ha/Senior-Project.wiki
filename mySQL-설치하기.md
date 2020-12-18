@@ -33,13 +33,15 @@
 
 # MySQL실행하기
 
-1. ```win + R```  --> cmd 실행
+1. ```win + R```  --> ```cmd 실행```
 
 2. ``` cd C:\Bitnami\wampstack-8.0.0-0\mysql\bin``` 으로 이동
 > 'C:\Bitnami\wampstack-8.0.0-0\mysql\bin' 위치에 있는 ```mysql.exe```를 실행 시키기 위해서! _(직접 실행하면 안돼요)_
 
-3. ```mysql -uroot -p``` 입력하면 비밀번호를 입력하라는 문장이 나옴
+3. ```mysql -uroot -p``` 입력하면 비밀번호를 입력하라는 문장이 나옴 여기서 비밀번호를 입력하고 Welcome이라는 말이 나오면 성공!
 
 ![login](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fu0jSR%2FbtqQJDzF5bV%2FuFoSG6q3BwpiakOxRzQzI0%2Fimg.png)
 
-여기서 비밀번호를 입력하고 Welcome이라는 말이 나오면 성공!
+
+## Reference
+[생활코딩 - MySQL설치](https://opentutorials.org/course/3161/19532)
