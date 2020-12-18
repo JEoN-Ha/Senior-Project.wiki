@@ -21,3 +21,12 @@
 ![password](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile29.uf.tistory.com%2Fimage%2F9947D3475BEE0F1D047426)
 
 > 이후 계속 `Next`버튼을 누르고 설치를 기다리기
+
+4. 설치가 완료 되면, 아래 두개의 창이뜨고, MySQL이 실행됨
+
+![installed](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile10.uf.tistory.com%2Fimage%2F99D108405BEE14FB0197B9)
+
+### 만약 MySQL이 실행되지 않는다면 & MySQL을 새로 실행 시켜야한다면
+> `C 드라이브` - `Bitnami` 폴더 - `wampstack-8.0.0-0` 폴더 - `manager-windows.exe` 실행
+
+![mysql](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fc6mcUf%2FbtqQwoxMHMR%2Fmg4K8XRxPBFG68PrwtRUn0%2Fimg.png)
