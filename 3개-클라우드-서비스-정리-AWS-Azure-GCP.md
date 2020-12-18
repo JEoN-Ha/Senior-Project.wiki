@@ -19,8 +19,14 @@ AWS는 가상 컴퓨터를 제공하는 것을 넘어서 컨테이너 기반의 
 > Amazon Relational Database Service(RDS)를 사용하면 클라우드에서 관계형 데이터베이스를 간편하게 설정, 운영 및 확장할 수 있습니다.
 
 > Amazon RDS는 여러 데이터베이스 인스턴스 유형(메모리, 성능 또는 I/O 최적화)으로 제공되며 Amazon Aurora, PostgreSQL, MySQL, MariaDB, Oracle Database 및 SQL Server를 비롯한 6개의 익숙한 데이터베이스 엔진 중에서 선택할 수 있습니다. AWS Database Migration Service를 사용하여 기존 데이터베이스를 Amazon RDS로 손쉽게 마이그레이션 또는 복제할 수 있습니다.
-우리가 필요한 서비스가 아마존 RDS로 보인다.
+
+**우리가 필요한 서비스가 아마존 RDS로 보인다.**
+
+# Azure
+Azure는 Microsoft에서 제공하는 클라우드 컴퓨팅 서비스를 말한다.
+- Azure 또한 교육융 계정에 대해 여러가지 혜택을 준다.
 # Reference
 
 [아마존 웹 서비스(AWS, Amazon Web Serivces)란?](https://www.44bits.io/ko/keyword/amazon-web-service)
-
+[AWS RDS 사용하기](https://velog.io/@noyo0123/AWS-RDS-%ED%94%84%EB%A6%AC%ED%8B%B0%EC%96%B4%EB%A1%9C-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0-gek2el89jw)
+[Azure 웹앱에서 SQL DB사용하기](http://blog.weirdx.io/post/33551)
