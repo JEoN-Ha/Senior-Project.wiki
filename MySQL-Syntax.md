@@ -269,5 +269,5 @@ USE [데이터베이스 이름];
 
 
 ## Reference
-[김승엽- MySQL 에서의 CRUD](https://medium.com/wasd/mysql-%EC%97%90%EC%84%9C%EC%9D%98-crud-6139d435e60a)
-[SQL Data Types Explained and MySQL Syntax Examples](https://www.freecodecamp.org/news/sql-data-types-mysql/)
+- [김승엽- MySQL 에서의 CRUD](https://medium.com/wasd/mysql-%EC%97%90%EC%84%9C%EC%9D%98-crud-6139d435e60a)
+- [SQL Data Types Explained and MySQL Syntax Examples](https://www.freecodecamp.org/news/sql-data-types-mysql/)
