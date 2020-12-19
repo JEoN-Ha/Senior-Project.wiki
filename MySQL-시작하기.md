@@ -13,7 +13,7 @@
 
 <br>
 
-아래 화면에서 형광펜 친 부분 클릭하고 계속 진행하기_(로그인 할 필요 없음!)_
+아래 화면에서 형광펜 친 부분 클릭하고 계속 진행하기 _(로그인 할 필요 없음!)_
 
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcECKjA%2FbtqQIXypezI%2FAbLwKakKGPRKxqxUGNklq1%2Fimg.png" width="30%">
 
