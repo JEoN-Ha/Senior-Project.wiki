@@ -17,6 +17,8 @@
 # 2. redux devtools 설치
 - [크롬 웹 스토어](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd/related)에서 다운받기
 - 프로젝트에 redux-devtools-extension 설치 (cmd에 `yarn add redux-devtools-extension` 입력)
+![검사](https://user-images.githubusercontent.com/52308823/103093455-b9422000-463d-11eb-9bcf-457a196f9e14.JPG)
+- 검사 창에서 실행된 action.type을 알 수 있고 State의 변화를 볼 수 있다.
 
 # 3. Store.js 추가
 - State와 action을 담을 Store.js가 필요하다.
