@@ -11,6 +11,8 @@
 
 # 1. Redux 설치
 - cmd창에 `npm install redux` 입력
+- 설치 후 해당 프로젝트 폴더로 이동
+- `yarn add redux react-redux` 입력
 
 # 2. redux devtools 설치
 - [크롬 웹 스토어](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd/related)에서 다운받기
