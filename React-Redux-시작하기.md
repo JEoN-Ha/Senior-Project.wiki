@@ -24,12 +24,33 @@
 - State와 action을 담을 Store.js가 필요하다.
 - State : 상태들 / action : state가 행하는 여러가지 행동들
 ``` javascript
+// Store.js 기본 형식
 import {createStore} from 'redux';
 
 createStore(function(state, action)){
     
-})
+}, window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__())
 ```
+# Dispatch를 통해서 State 값 전달
+``` javascript
+export default class AddNumber extends Component {
+    state = {size:1}
+    render() {
+        return (
+            <div>
+                <h1>Add Number</h1>
+                <input type="button" value="+" onClick={function(){
+                    // this.props.onClick(this.state.size); 로 했던 props 전달을 store를 통해서 함
+                    store.dispatch({type:'INCREMENT', size:this.state.size});
+                }.bind(this)}></input>
+            </div>
+        )
+    }
+}
+```
+- dispathc({type:~~ , store에서 가져올 state})
+- type : action의 이름이라고 보면 됨
+- 위 예시의 size처럼 가져올 state의 이름을 적음
 
 # React-Redux 연동 후 App.js의 변화
 ``` javascript
