@@ -9,18 +9,18 @@
 - 필요한 정보를 얻기 위해 필요로 하는 컴포넌트만 알면 되지만 모든 컴포넌트가 필요 없는 소문을 듣게 된다. 또한 소문을 듣기 위해 집집마다(컴포넌트마다) 연결이 되어 있어야한다. (React가 Event와 Props로 컴포넌트들을 연결하는 것처럼) 작은 동네에서는 이 소문만으로 전달하는 것이 괜찮을 수 있지만 아주 큰 국가(큰 프로젝트)에서는 엄청나게 불편할 것이다.
 - 반면에, **React-Redux는 방송국과 같이 그 정보가 필요한 컴포넌트에게만 전달을 해주고 컴포넌트도 하고 싶은 말이 있을 때 Redux를 통해서 제보를 한다.**
 
-# 1. Redux 설치
+# Redux 설치
 - cmd창에 `npm install redux` 입력
 - 설치 후 해당 프로젝트 폴더로 이동
 - `yarn add redux react-redux` 입력
 
-# 2. redux devtools 설치
+# redux devtools 설치
 - [크롬 웹 스토어](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd/related)에서 다운받기
 - 프로젝트에 redux-devtools-extension 설치 (cmd에 `yarn add redux-devtools-extension` 입력)
 ![검사](https://user-images.githubusercontent.com/52308823/103093455-b9422000-463d-11eb-9bcf-457a196f9e14.JPG)
 - 검사 창에서 실행된 action.type을 알 수 있고 State의 변화를 볼 수 있다.
 
-# 3. Store.js 추가
+# Store.js 추가
 - State와 action을 담을 Store.js가 필요하다.
 - State : 상태들 / action : state가 행하는 여러가지 행동들
 ``` javascript
@@ -31,6 +31,43 @@ createStore(function(state, action)){
 })
 ```
 
+# React-Redux 연동 후 App.js의 변화
+``` javascript
+// AddNumberRoot와 DisplayNumberRoot 부분을 집중해서 봐주세요!
+// React : Props로 전달
+class App extends Component {
+  state = {number:0}
+  render(){
+    return (
+      <div className="App">
+        <h1>Root</h1>
+        <AddNumberRoot onClick={function(size){
+          this.setState({number:this.state.number + size});
+        }.bind(this)}></AddNumberRoot>
+        <DisplayNumberRoot number={this.state.number}></DisplayNumberRoot>
+      </div>
+    );
+  }
+}
+
+export default App;
+
+// React-Redux : Props가 필요 없어짐!
+class App extends Component {
+  state = {number:0}
+  render(){
+    return (
+      <div className="App">
+        <h1>Root</h1>
+        <AddNumberRoot></AddNumberRoot>
+        <DisplayNumberRoot></DisplayNumberRoot>
+      </div>
+    );
+  }
+}
+
+export default App;
+```
 내용 추가중
 
 # 참고자료
