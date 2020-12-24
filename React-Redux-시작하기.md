@@ -1,3 +1,13 @@
+# Redux란?
+- React만 존재할 때는 React 컴포넌트 자신이 개별적으로 상태관리를 한다.
+- React + Redux는 **상태관리를 하는 전용 장소(Store)에서 상태를 관리**하고, React 컴포넌트는 그걸 보여주기만 하는 용도로 쓰인다.  
+- 따라서, **개발의 복잡성을 낮춰줌**
+
+# React-Redux와 React의 비교
+![캡처](https://user-images.githubusercontent.com/52308823/103090995-1a65f580-4636-11eb-9acf-7b4e73d22764.JPG)
+- React는 소문, Redux는 미디어와 같다.
+- 필요한 정보를 얻기 위해 필요로 하는 컴포넌트만 알면 되지만 모든 컴포넌트가 필요 없는 소문을 듣게 된다. 또한 소문을 듣기 위해 집집마다(컴포넌트마다) 연결이 되어 있어야한다. (React가 Event와 Props로 컴포넌트들을 연결하는 것처럼) 작은 동네에서는 이 소문만으로 전달하는 것이 괜찮을 수 있지만 아주 큰 국가(큰 프로젝트)에서는 엄청나게 불편할 것이다.
+- 반면에, **React-Redux는 방송국과 같이 그 정보가 필요한 컴포넌트에게만 전달을 해주고 컴포넌트도 하고 싶은 말이 있을 때 Redux를 통해서 제보를 한다.**
 # 1. Redux 설치
 - cmd창에 `npm install redux` 입력
 
@@ -6,3 +16,7 @@
 - 프로젝트에 redux-devtools-extension 설치 (cmd에 `yarn add redux-devtools-extension` 입력)
 
 - 내용 추가 예정!
+
+# 참고자료
+[참고1](https://medium.com/@ca3rot/%EC%95%84%EB%A7%88-%EC%9D%B4%EA%B2%8C-%EC%A0%9C%EC%9D%BC-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-%EC%89%AC%EC%9A%B8%EA%B1%B8%EC%9A%94-react-redux-%ED%94%8C%EB%A1%9C%EC%9A%B0%EC%9D%98-%EC%9D%B4%ED%95%B4-1585e911a0a6)
+[참고2 - 생활코딩](https://www.youtube.com/watch?v=fkNdsUVBksw&list=PLuHgQVnccGMDuVdsGtH1_452MtRxALb_7&index=1)
