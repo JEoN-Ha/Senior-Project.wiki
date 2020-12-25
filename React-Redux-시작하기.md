@@ -48,7 +48,7 @@ export default class AddNumber extends Component {
     }
 }
 ```
-- dispathc({type:~~ , store에서 가져올 state})
+- dispatch({type:~~ , store에서 가져올 state})
 - type : action의 이름이라고 보면 됨
 - 위 예시의 size처럼 가져올 state의 이름을 적음
 
