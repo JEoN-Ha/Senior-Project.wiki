@@ -20,6 +20,26 @@
 - 프로젝트에 redux-devtools-extension 설치 (cmd에 `yarn add redux-devtools-extension` 입력)
 ![검사](https://user-images.githubusercontent.com/52308823/103093455-b9422000-463d-11eb-9bcf-457a196f9e14.JPG)
 - 검사 창에서 실행된 action.type을 알 수 있고 State의 변화를 볼 수 있다.
+# Provider
+Provider는 어렵게 생각할거 없이 단순한 하나의 컴포넌트이다. 
+react로 작성된 컴포넌트들을 Provider안에 넣으면 하위 컴포넌트들이 Provider를 통해 redux store에 접근이 가능해진다.
+```javascript
+// redux를 적용한 index.js
+import React from 'react';
+import ReactDOM from 'react-dom';
+import './index.css';
+import App from './App';
+import reportWebVitals from './reportWebVitals';
+import store from './store';
+import {Provider} from 'react-redux';
+
+ReactDOM.render(
+  <Provider store={store}>
+    <App />
+  </Provider>,
+  document.getElementById('root')
+);
+```
 
 # Store.js 추가
 - State와 action을 담을 Store.js가 필요하다.
