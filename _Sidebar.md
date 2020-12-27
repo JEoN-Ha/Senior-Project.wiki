@@ -1,4 +1,3 @@
-* [Home][home]
 # React
 - [React Developer Tools][react_developer_tools]
 - [React Redux 시작하기][react_redux_start]
@@ -24,6 +23,8 @@
 # 자료 조사
 - [Django vs Node.js][django_vs_nodejs]
 - [React.js vs Vue.js][reactjs_vs_vuejs]
+
+- [Home][home]
 
 [home]: https://github.com/JEoN-Ha/Senior-Project/wiki
 [클라우드 비교]: https://github.com/JEoN-Ha/Senior-Project/wiki/3%EA%B0%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A0%95%EB%A6%AC-AWS-Azure-GCP
