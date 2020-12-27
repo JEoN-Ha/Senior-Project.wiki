@@ -7,12 +7,13 @@
 - [HTML의 약속][appointment_HTML]
 
 # Server
-## Azure
+
+### Azure
 - [3개 클라우드 서비스 정리 AWS Azure GCP][클라우드 비교]
 - [Azure로 DB 구축하기][azure_db]
-## Express
+### Express
 - [Express를 이용하여 DB와 Sever연결하기(가제,작성중)][using_express_connect_db_to_server]
-## MySQL
+### MySQL
 - [MySQL 시작하기][mysql_start]
 - [MySQL Syntax][mysql_syntax]
 
