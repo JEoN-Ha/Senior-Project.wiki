@@ -24,6 +24,7 @@
 - [Django vs Node.js][django_vs_nodejs]
 - [React.js vs Vue.js][reactjs_vs_vuejs]
 
+# Etc.
 - [Home][home]
 
 [home]: https://github.com/JEoN-Ha/Senior-Project/wiki
