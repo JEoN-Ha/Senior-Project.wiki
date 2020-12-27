@@ -10,7 +10,7 @@ Express를 사용해서 DB랑 Server를 연동 시켜볼 예정!
 # Before Start
 
 1. [mysql시작하기](https://github.com/JEoN-Ha/Senior-Project/wiki/MySQL-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
-2. [mysql workbench설치하기(중간쯤에 있음)](https://github.com/JEoN-Ha/Senior-Project/wiki/Azure%EB%A1%9C-DB-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+2. [MySQL Workbench설치하기(중간쯤에 있음)](https://github.com/JEoN-Ha/Senior-Project/wiki/Azure%EB%A1%9C-DB-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 3. React작업공간 만들기 (있다면 pass)
 
 ```
@@ -70,7 +70,7 @@ C:\Users\기지연\testforwiki\server>npm install body-parser --save
 
 이것들이 설치 되는동안에 앞에서 만든 React 작업공간을 열어서 
 
-루트폴더에 `server`폴더를 생성 후에, 그 안에 server.js파일을 생성한다.
+루트폴더에 `server`폴더를 생성 후에, 그 안에 `server.js`파일을 생성한다.
 
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FblqfOx%2FbtqRGpgdqq7%2F4bLrUdxNXjxDOdfdTr5re1%2Fimg.png" width ="40%">
 
@@ -221,11 +221,11 @@ C:\Users\기지연\testforwiki\server>node server.js
 
 <br>
 
-이제 `mysql workbench`를 실행하여 어떻게 되나 보자(?)
+이제 `MySQL Workbench`를 실행하여 어떻게 되나 보자(?)
 
-> mysql workbench를 실행시켜 상단 메뉴바의 `database` - `connect to database` - `ok` 클릭
-
+> MySQL Workbench를 실행시켜 상단 메뉴바의 `database` - `connect to database` - `ok` 클릭
 > 아래 화면의 빨간색 박스의 `test`토글에 마우스를 갖다대면 나타나는 `표에 번개치는 아이콘` 클릭
+
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FpvXWK%2FbtqRAkT3DYy%2FU69LSBdIHbvGMlStZNFGw1%2Fimg.png" width ="40%">
 
 <br>
