@@ -25,6 +25,7 @@ C:\Users\기지연>npm install express --save
 ```
 
 여기서 뒤의 `--save`는 해도 되고 안해도 됨!
+<why?>
 
 <br>
 
@@ -56,6 +57,7 @@ mysql> exit
 ## Server와 DB연동하기
 
 Database를 만들었으면 이제 `명령프롬프트 창`을 열어서 다음과 같이 입력한다.
+<cors, body-parse>
 
 ```
 
