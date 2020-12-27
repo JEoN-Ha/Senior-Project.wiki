@@ -253,3 +253,12 @@ C:\Users\기지연\testforwiki\server>node server.js
 여기서부터는 [참고](https://github.com/JEoN-Ha/Senior-Project/wiki/Azure-Web-App-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)를 따라하면 아래와 같은 웹 페이지가 생성된다!
 
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fwg1Zv%2FbtqRrQGsOYL%2FWyjkO4TTDusiyhauNmu0Ak%2Fimg.png" width ="70%">
+
+
+
+## Reference
+- [Azure로 DB 구축하기]https://github.com/JEoN-Ha/Senior-Project/wiki/Azure%EB%A1%9C-DB-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0
+- [Azure Web App 시작하기]https://github.com/JEoN-Ha/Senior-Project/wiki/Azure-Web-App-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0
+- [MySQL시작하기]https://github.com/JEoN-Ha/Senior-Project/wiki/MySQL-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0
+- [MySQL Syntax]https://github.com/JEoN-Ha/Senior-Project/wiki/MySQL-Syntax
+- [티스토리 블로그 - 혁이는 코딩중]https://coding-hyeok.tistory.com/category/React
