@@ -9,7 +9,7 @@
 ### Azure
 - [3개 클라우드 서비스 정리 AWS Azure GCP][클라우드 비교]
 - [Azure로 DB 구축하기][azure_db]
-- [Azure로 WEB APP 시작하기][azure_web_app]
+- [Azure로 Web App 시작하기][azure_web_app]
 ### Express
 - [Express를 이용하여 DB와 Sever연결하기(가제,작성중)][using_express_connect_db_to_server]
 ### MySQL
