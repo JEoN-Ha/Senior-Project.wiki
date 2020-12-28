@@ -1,7 +1,6 @@
 # React
 - [React Developer Tools][react_developer_tools]
 - [React Redux 시작하기][react_redux_start]
-- [React Developer Tools][react_developer_tools]
 - [React에서 중요할 수 도 있는 이모저모][react_important_thing_maybe]
 - [HTML의 약속][appointment_HTML]
 
