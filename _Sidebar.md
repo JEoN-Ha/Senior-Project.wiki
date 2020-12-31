@@ -10,6 +10,7 @@
 - [3개 클라우드 서비스 정리 AWS Azure GCP][클라우드 비교]
 - [Azure로 DB 구축하기][azure_db]
 - [Azure로 Web App 시작하기][azure_web_app]
+- [Github Action을 통해 Azure Web Server에 자동 배포하기][deploy_to_azure_web_server_use_github_action]
 ### Express
 - [Express를 이용하여 DB와 Sever연결하기(가제,작성중)][using_express_connect_db_to_server]
 ### MySQL
@@ -42,3 +43,4 @@
 [reactjs_vs_vuejs]: https://github.com/JEoN-Ha/Senior-Project/wiki/React.js-vs-Vue.js
 [react_important_thing_maybe]: https://github.com/JEoN-Ha/Senior-Project/wiki/React%EC%97%90%EC%84%9C-%EC%A4%91%EC%9A%94%ED%95%A0-%EC%88%98-%EB%8F%84-%EC%9E%88%EB%8A%94-%EC%9D%B4%EB%AA%A8%EC%A0%80%EB%AA%A8
 [vue_hello_world]: https://github.com/JEoN-Ha/Senior-Project/wiki/Vue-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Hello-world
+[deploy_to_azure_web_server_use_github_action]: https://github.com/JEoN-Ha/Senior-Project/wiki/Github-Action%EC%9D%84-%ED%86%B5%ED%95%B4-Azure-Web-Server%EC%97%90-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0
