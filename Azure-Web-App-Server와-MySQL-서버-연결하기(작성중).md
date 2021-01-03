@@ -110,8 +110,11 @@ node server.js
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbGQTtw%2FbtqSjAbmyvU%2FF8fe1JQyOeThglkBC4gIdk%2Fimg.png" width = "50%">
 
 <br>
-<br>
+여기까지 DB서버와 통신하는 방법을 알아보았고, 
+이제 Wep App을 배포해서 DB서버와 연동을 해 볼 예정!
 
+<br>
+<br>
 
 # Azure에서 Node.js 웹앱 만들기(배포하기)
 
