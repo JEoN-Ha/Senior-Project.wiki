@@ -169,3 +169,8 @@ node server.js
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FqmDMq%2FbtqSxClwuU6%2FNoripVTukEgur7CdcNcAC0%2Fimg.png" width = "30%">
 
 
+
+### Reference
+[Azure에서 Node.js 웹앱 만들기](https://docs.microsoft.com/ko-kr/azure/app-service/quickstart-nodejs?pivots=platform-linux)
+[기존 Azure App Service를 Azure Database for MySQL 서버에 연결](https://docs.microsoft.com/ko-kr/azure/mysql/howto-connect-webapp)
+[Azure로 DB 구축하기](https://github.com/JEoN-Ha/Senior-Project/wiki/Azure%EB%A1%9C-DB-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
