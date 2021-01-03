@@ -1,16 +1,132 @@
 
+# DB Server연결하기
+
 ## 시작하기 전에, 
+1. [Azure로 DB 구축하기](https://github.com/JEoN-Ha/Senior-Project/wiki/Azure%EB%A1%9C-DB-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0) 를 참고해서 DB서버 생성 후, mysql에 연동시킨다.
+_(맨 아래의 예제 코드넣는 부분은 할 필요없음!!)_
+
+2. 연동한 후, 새로운 데이터 베이스를 생성한다.
+    ```
+    CREATE DATABASE `[DB이름]`;
+    ```
+
+3. `cmd`에서, 다음을 실행한다.
+    ```
+     cd 프로젝트 폴더
+    npm install mysql
+    ```
+
+<br>
+
+## 시작하기
+
+Visual Studio Code에서 React 프로젝트를 Open하고, 
+1. `server`폴더를 생성한다.
+2. `server`폴더 안에 `server.js`파일을 만든다.
+
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FblqfOx%2FbtqRGpgdqq7%2F4bLrUdxNXjxDOdfdTr5re1%2Fimg.png" width = "40%">
+
+그 후,  다음 예제 코드를 복사해 붙여넣기한다.
+
+- 여기서, `config`의 `host` , `user`, `password`는 시작하기 전에 만든 DB서버의 것들을 붙여넣는다.
+
+- 그리고 `database` 부분에는 mysql workbench에서 생성한 DB이름을 넣으면 된다. 
+
+```
+const mysql = require('mysql');
+
+var config =
+{
+    host: 'mydemoserver.mysql.database.azure.com',
+    user: 'myadmin@mydemoserver',
+    password: 'your_password',
+    database: 'quickstartdb',
+    port: 3306,
+    ssl: false
+};
+
+const conn = new mysql.createConnection(config);
+
+conn.connect(
+    function (err) { 
+    if (err) { 
+        console.log("!!! Cannot connect !!! Error:");
+        throw err;
+    }
+    else
+    {
+       console.log("Connection established.");
+           queryDatabase();
+    }   
+});
+
+function queryDatabase(){
+       conn.query('DROP TABLE IF EXISTS inventory;', function (err, results, fields) { 
+            if (err) throw err; 
+            console.log('Dropped inventory table if existed.');
+        })
+       conn.query('CREATE TABLE inventory (id serial PRIMARY KEY, name VARCHAR(50), quantity INTEGER);', 
+            function (err, results, fields) {
+                if (err) throw err;
+            console.log('Created inventory table.');
+        })
+       conn.query('INSERT INTO inventory (name, quantity) VALUES (?, ?);', ['banana', 150], 
+            function (err, results, fields) {
+                if (err) throw err;
+            else console.log('Inserted ' + results.affectedRows + ' row(s).');
+        })
+       conn.query('INSERT INTO inventory (name, quantity) VALUES (?, ?);', ['orange', 154], 
+            function (err, results, fields) {
+                if (err) throw err;
+            console.log('Inserted ' + results.affectedRows + ' row(s).');
+        })
+       conn.query('INSERT INTO inventory (name, quantity) VALUES (?, ?);', ['apple', 100], 
+        function (err, results, fields) {
+                if (err) throw err;
+            console.log('Inserted ' + results.affectedRows + ' row(s).');
+        })
+       conn.end(function (err) { 
+        if (err) throw err;
+        else  console.log('Done.') 
+        });
+};
+```
+그 다음,
+
+`cmd`에서 
+
+```
+cd server
+node server.js
+```
+실행하면, cmd화면에는 다음과 같은 로그가 찍힌다.  
+
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FOBLT5%2FbtqSdubEQlD%2FK2XRliTzJlDqafKnCL55kK%2Fimg.png" width = "40%">
+
+<br>
+
+그리고 mysql workbench에서 확인해보면, Table이 생성되고 값들이 Insert된 것을 확인할 수 있다. 
+
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbGQTtw%2FbtqSjAbmyvU%2FF8fe1JQyOeThglkBC4gIdk%2Fimg.png" width = "50%">
+
+<br>
+<br>
+
 
 # Azure에서 Node.js 웹앱 만들기(배포하기)
+
 로컬에 있는 React 프로젝트를 배포하기 위해서 필요한 Tool을 설치해야함!
 
  `Visual Studio Code`의 `Extension`에서 `Azure Tools`를 설치 
 
 <img src = "https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FZRrNi%2FbtqSATAwA4S%2FHA1BZ0SaTtWKPsdkJ2rbHk%2Fimg.png" width="90%">
 
+<br>
+
 설치가 완료되면  Azure 아이콘이 생성 되는데, 이걸 클릭하면, 아래와 같은 화면이 나온다. 빨간 박스쳐진 `Deploy to Web app`을 클릭하면 Web App을 생성할 수 있다.
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcawkX4%2FbtqSa9FBce6%2FzL02HV9fIc0P3htZ8gsRDk%2Fimg.png" width = "30%">
 
+<br>
 
 이 부분에서는 배포하고자 하는 프로젝트 폴더를 선택한다. `Browse`를 눌러 다른 폴더를 선택 할 수도 있고, 현재 `Visual Studio Code`에 열려있는 폴더를 선택할 수 있다.(예시에서는 `main_page`폴더가 열려있는 상태여서 목록에 뜬것!) 
 
@@ -53,18 +169,3 @@
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FqmDMq%2FbtqSxClwuU6%2FNoripVTukEgur7CdcNcAC0%2Fimg.png" width = "30%">
 
 
-
-
-
-## DB Server연결하기
-
-
-
-<img src="" width = "70%">
-<img src="" width = "70%">
-<img src="" width = "70%">
-<img src="" width = "70%">
-<img src="" width = "70%">
-<img src="" width = "70%">
-<img src="" width = "70%">
-<img src="" width = "70%">
