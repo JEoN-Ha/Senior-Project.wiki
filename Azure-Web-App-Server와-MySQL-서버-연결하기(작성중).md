@@ -127,6 +127,7 @@ node server.js
 <br>
 
 설치가 완료되면  Azure 아이콘이 생성 되는데, 이걸 클릭하면, 아래와 같은 화면이 나온다. 빨간 박스쳐진 `Deploy to Web app`을 클릭하면 Web App을 생성할 수 있다.
+
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcawkX4%2FbtqSa9FBce6%2FzL02HV9fIc0P3htZ8gsRDk%2Fimg.png" width = "30%">
 
 <br>
@@ -174,6 +175,6 @@ node server.js
 
 
 ### Reference
-[Azure에서 Node.js 웹앱 만들기](https://docs.microsoft.com/ko-kr/azure/app-service/quickstart-nodejs?pivots=platform-linux)
-[기존 Azure App Service를 Azure Database for MySQL 서버에 연결](https://docs.microsoft.com/ko-kr/azure/mysql/howto-connect-webapp)
-[Azure로 DB 구축하기](https://github.com/JEoN-Ha/Senior-Project/wiki/Azure%EB%A1%9C-DB-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+- [Azure에서 Node.js 웹앱 만들기](https://docs.microsoft.com/ko-kr/azure/app-service/quickstart-nodejs?pivots=platform-linux)
+- [기존 Azure App Service를 Azure Database for MySQL 서버에 연결](https://docs.microsoft.com/ko-kr/azure/mysql/howto-connect-webapp)
+- [Azure로 DB 구축하기](https://github.com/JEoN-Ha/Senior-Project/wiki/Azure%EB%A1%9C-DB-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
