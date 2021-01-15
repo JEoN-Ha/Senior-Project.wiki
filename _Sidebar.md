@@ -25,6 +25,9 @@
 - [Django vs Node.js][django_vs_nodejs]
 - [React.js vs Vue.js][reactjs_vs_vuejs]
 
+# SketchUp
+- [SketchUp stl 변환하기][sketchup_stl]
+
 # Etc.
 - [Home][home]
 
@@ -44,3 +47,4 @@
 [react_important_thing_maybe]: https://github.com/JEoN-Ha/Senior-Project/wiki/React%EC%97%90%EC%84%9C-%EC%A4%91%EC%9A%94%ED%95%A0-%EC%88%98-%EB%8F%84-%EC%9E%88%EB%8A%94-%EC%9D%B4%EB%AA%A8%EC%A0%80%EB%AA%A8
 [vue_hello_world]: https://github.com/JEoN-Ha/Senior-Project/wiki/Vue-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Hello-world
 [deploy_to_azure_web_server_use_github_action]: https://github.com/JEoN-Ha/Senior-Project/wiki/Github-Action%EC%9D%84-%ED%86%B5%ED%95%B4-Azure-Web-Server%EC%97%90-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0
+[sketchup_stl]:https://github.com/JEoN-Ha/Senior-Project/wiki/SketchUp-stl%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EB%B3%80%ED%99%98%ED%95%98%EA%B8%B0
