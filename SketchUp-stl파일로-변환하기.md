@@ -1,3 +1,11 @@
+## SketchUp
+- 전문지식없이 3D 도면을 그릴 수 있는 프로그램
+- 다른 사람들이 만든 component를 이용하여 꽤 그럴싸한 도면을 그릴 수 있음
+- stl 파일로 export 가능
+
+## SketchUp 2017 단축키
+![image](https://user-images.githubusercontent.com/52308823/104844132-a9062380-5911-11eb-97d1-24412b417a65.png)
+
 ## 플러그인 설치
 1. SketchUp 상단 메뉴 - Windows - Extension Warehouse
 2. `Sketchup STL` 검색
